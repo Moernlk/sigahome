@@ -1,0 +1,582 @@
+/* Refactored media queries to use width-based conditions (min-width/max-width in px) for consistent scaling with page width. Replaced invalid dvw units in queries with px breakpoints. Adjusted button sizes proportionally using dvw for properties. */
+
+/* Large screens (e.g., desktops) *//*
+@media (min-width: 1000px) {
+.comand-center-index {
+    flex-direction: row;
+
+    justify-self: flex-end;
+    min-width: fit-content;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 90dvw;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+    padding: 25px 25px 25px 25px;  
+  }
+  .popup-informations {
+    margin: 135px 0px 0 0dvh;
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 10px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 20px;
+    right: 20px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .geral-page, .uprline{
+    min-width: 90dvw;
+  }
+}
+
+/* Medium-large screens (e.g., laptops) *//*
+@media (min-width: 992px) and (max-width: 1199px) {
+.comand-center-index {
+    flex-direction: row;
+
+    justify-self: flex-end;
+    align-self: center;
+    width: fit-content;
+    justify-content: space-between;
+    padding: 10px 25px 25px 25px;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+    padding: 25px 25px 25px 25px;  
+  }
+  .popup-informations {
+    margin: 135px 0px 0 0dvh;
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 10px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 20px;
+    right: 20px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .geral-page, .uprline{
+    min-width: 90dvw;
+  }
+}
+
+/* Medium screens (e.g., tablets landscape) *//*
+@media (min-width: 768px) and (max-width: 991px) {
+.comand-center-index {
+    flex-direction: row;
+
+    justify-self: flex-end;
+    align-self: center;
+    width: fit-content;
+    justify-content: space-between;
+    padding: 10px 25px 25px 25px;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+    padding: 25px 25px 25px 25px;  
+  }
+  .popup-informations {
+    margin: 135px 0px 0 0dvh;
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 10px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 20px;
+    right: 20px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .geral-page, .uprline{
+    min-width: 90dvw;
+  }
+}
+
+/* Small-medium screens (e.g., tablets portrait) *//*
+@media (min-width: 576px) and (max-width: 767px) {
+.comand-center-index {
+    flex-direction: row;
+
+    justify-self: flex-end;
+    align-self: center;
+    width: fit-content;
+    justify-content: space-between;
+    padding: 10px 25px 25px 25px;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+    padding: 25px 25px 25px 25px;  
+  }
+  .popup-informations {
+    margin: 135px 0px 0 0dvh;
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 10px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 20px;
+    right: 20px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .geral-page, .uprline{
+    min-width: 90dvw;
+  }
+}
+
+/* Small screens (e.g., phones landscape) *//*
+@media (min-width: 480px) and (max-width: 575px) {
+  .comand-center-index {
+    flex-direction: row;
+
+    justify-self: flex-end;
+    align-self: center;
+    width: fit-content;
+    justify-content: space-between;
+    padding: 10px 25px 25px 25px;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+    padding: 25px 25px 25px 25px;  
+  }
+  .popup-informations {
+    margin: 135px 0px 0 0dvh;
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 10px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 20px;
+    right: 20px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .geral-page, .uprline{
+    min-width: 96dvw;
+    max-width: 440px;
+  }
+}
+
+/* Extra small screens (e.g., phones portrait) *//*
+@media (max-width: 479px) {
+  .comand-center-index {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+    justify-self: flex-end;
+    align-self: center;
+    max-width: 90dvw;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+    padding: 25px -10px 25px 10px;  
+  }
+  .rightComand{
+    padding: 25px 0px 25px 0px;  
+  }
+  .leftComand{
+    padding: 25px 0px 25px 0px;  
+  }  
+  .popup-informations {
+    margin: 135px 0px 0 0dvh;
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 4px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 21px;
+    right: 21px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .geral-page, .uprline{
+    min-width: 330px;
+    width: 100dvw;
+    max-width: 440px;
+  }
+}
+*/
+  
+@media (orientation:portrait) {
+  .conteiner{
+    display: flex;
+    border-color: red;
+    justify-content: end;
+    flex-direction: column-reverse;
+  }
+  .comand-center-index {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+    justify-self: flex-end;
+    align-self: center;
+    max-width: 90dvw;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+    padding: 25px -10px 25px 10px;  
+  }
+  .rightComand{
+    padding: 25px 0px 25px 0px;  
+  }
+  .leftComand{
+    padding: 25px 0px 25px 0px;  
+  }  
+  .popup-informations {
+    margin: 0px 0px 150px 0dvh;
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 4px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 21px;
+    right: 21px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .geral-page, .uprline{
+    min-width: 330px;
+    width: 100dvw;
+    max-width: 440px;
+  }
+}
+
+@media (orientation: landscape){
+   .comand-center-index {
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    
+    justify-self: flex-end;
+    align-self: center;
+    min-width: 9dvw;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+    padding: 25px -10px 25px 10px;  
+  }
+  .rightComand{
+    padding: 25px 0px 25px 0px;  
+  }
+  .leftComand{
+    padding: 25px 0px 25px 0px;  
+  }  
+  .btn-index:hover .popup-informations {
+    margin: 155px 0px 0 0px;
+  }
+  .sub-btn-div:hover .popup-informations {
+    
+    margin: 100px 0px 0 0px;
+
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 4px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 21px;
+    right: 21px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .geral-page, .uprline{
+    min-width: 440px;;
+    max-width: 440px;
+  }
+
+}
+
+/* Very small screens *//*
+@media (max-width: 360px) {
+  .comand-center-index {
+    flex-direction: row;
+
+    justify-self: flex-end;
+    align-self: center;
+    min-width: 98dvw;
+    justify-content: space-between;
+    padding: 10px 25px 25px 25px;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+    
+  }
+  .popup-informations {
+    margin: 135px 0px 0 0dvh;
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 10px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 20px;
+    right: 20px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .pages{
+    width: 430px;  
+  }
+}
+
+/* Ultra small screens *//*
+@media (max-width: 320px) {
+  .comand-center-index {
+    flex-direction: row;
+
+    justify-self: flex-end;
+    align-self: center;
+    min-width: 30dvw;
+    justify-content:center;
+  
+  }
+  .centerComand{
+    flex-direction: row;
+    align-self: center; 
+  }
+  .popup-informations {
+    margin: 135px 0px 0 0dvh;
+  }
+  .btn-progresso, .btn-agenda, .btn-recursos, .btn-index {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    margin: 0px 10px;
+  }
+  .prg-btn-img, .btn-img {
+    width: 40px;
+    height: 40px;
+    user-select: none;
+    -webkit-user-drag: none;
+    bottom: 20px;
+    right: 20px;
+    pointer-events: none;
+  }
+  .sec-btn-img {
+    min-width: 20px;
+    min-height: 20px;
+    max-width: 20px;
+    max-height: 20px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .pages{
+    width: 430px;  
+  }
+}
+
+/* LOGIN MEDIA QUERRY AREA  */
+
+@media(orientation: portrait){
+
+  .cnt{
+  
+    flex-direction: column-reverse;
+  }
+
+  .btns-idx{
+    width: 30px;
+    height: 30px;
+    margin: -15px;
+    margin-top: 70px;
+    opacity: 100;
+    transition: opacity 1s, margin 0.7s;
+    
+  }
+  .cnt:hover .btns-idx
+  {
+    margin: 0;
+  }
+}
+@media(orientation: landscape){
+  .logincenterdiv{
+    position: relative;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color:' rgba(255, 255, 255, 0.063)';
+    width: 480px;
+
+  }
+  .btnindexdiv{
+    display: contents;
+    position: relative;
+
+    
+  } 
+
+  .cnt{
+  
+    flex-direction: column;
+  }
+
+  .btns-idx{
+    width: 30px;
+    height: 30px;
+    margin: -15px;
+    margin-bottom: 70px;
+    opacity: 0;
+    transition: opacity 1s, margin 0.7s;
+  }
+
+}
